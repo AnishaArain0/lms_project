@@ -2,7 +2,7 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0">
     <modelVersion>4.0.0</modelVersion>
     <groupId>edu.hitms</groupId>
-    <artifactId>Lab10</artifactId>
+    <artifactId>Lab14</artifactId>
     <version>1.0</version>
 
     <properties>
@@ -25,6 +25,12 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
+            </plugin>
+            <!-- Generates HTML API docs in target/site/apidocs -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>3.6.3</version>
             </plugin>
         </plugins>
     </build>
